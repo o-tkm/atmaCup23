@@ -1,0 +1,13 @@
+input/
+output/
+submissions/
+__pycache__/
+.ipynb_checkpoints/
+*.npy
+*.pt
+*.ckpt
+*.pkl
+*.csv
+*.parquet
+.env
+.DS_Store
